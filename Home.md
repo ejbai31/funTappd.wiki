@@ -2,8 +2,9 @@ Welcome to the funTappd wiki!
 
 # funTappd Design Documents
 
-* MVP list
-* Wireframes
-* Sample State
-* Routes
-* Schema
+* [MVP list](mvp-list)
+* [Database Schema](database-schema)
+* [Routes](routes)
+* [Sample State](sample-state)
+* [Component Hierarchy](component-hierarchy)
+* [Wireframes](wireframes)
