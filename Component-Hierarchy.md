@@ -17,28 +17,38 @@
     * UserInfoItem
 * TopListContainer
     * TopListIndex
-          * TopListItems
-## Beer 
+         * TopListItems
+## Beers 
 * BeerContainer
     * BeerIndex
          * BeerIndexItem
+
 * BeerSearchContainer
     * BeerListIndex
-          * BeerListItem
+         * BeerListItem
+
+## Breweries
+* BreweriesContainer
+    * BreweriesIndex
+         * BreweriesIndexItem
+
+* BreweriesSearchContainer
+    * BreweriesListIndex
+         * BreweriesListItem
 
 ## Beer Show
 * BeerShowContainer
     * BeerShow
 * BeerReviewContainer
     * BeerReviewIndex
-          * BeerReviewItem
+         * BeerReviewItem
 
 ## Brewery Show
 * BreweryShowContainer
     * BreweryShow
 * BreweryReviewContainer
      * BreweryReviewIndex
-            * BreweryReviewItem
+          * BreweryReviewItem
 
 ## Review Form
 * ReviewFormContainer
