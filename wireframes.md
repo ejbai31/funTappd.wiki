@@ -12,11 +12,11 @@
 
 ## Beer Show
 
-![Beer Show](https://i.imgur.com/mJtPGDD.png)
+![Beer Show](https://i.imgur.com/qQVqUC5.png)
 
 ## Brewery Show 
 
-![Brewery Show](https://i.imgur.com/HPaz5gP.png)
+![Brewery Show](https://i.imgur.com/rzBsMbR.png)
 
 ## Review Form
 
