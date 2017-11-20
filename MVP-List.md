@@ -1,5 +1,3 @@
-# MVP List 
-
 funTappd is a clone of the popular beer rating application, Untappd. Users will be able to share their ratings of beers they have consumed to their friends and followers. 
 
 
