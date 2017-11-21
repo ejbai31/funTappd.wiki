@@ -4,12 +4,12 @@
       users:{
       1: {
         id: 1,
-        username: eddybai,
+        username: 'eddybai',
         img_url: '????'
          },
       2: {
         id: 2,
-        username: twong,
+        username: 'twong',
         img_url: '????'
          }
       },
