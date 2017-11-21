@@ -17,8 +17,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | type        | string    | not null              |
-| abv         | integer   |                       |
-| review_id   | integer   | not null, foreign key |
+| abv         | integer   | not null              |
 | brewery_id  | integer   | not null, foreign key |
 | img_url     | string    | not null              |
 | created_at  | datetime  | not null              |
@@ -31,7 +30,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | location    | string    | not null              |
-| review_id   | integer   | not null, foreign key |
 | img_url     | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
