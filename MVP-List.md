@@ -34,7 +34,7 @@ funTappd is a clone of the popular beer rating application, Untappd. Users will 
 
    * Smooth, bug-free navigation
 
-**7. Checkins**
+**7. Checkins-Bonus**
 
    * Users can associate a checkin with the review to share where they had that drink
 
